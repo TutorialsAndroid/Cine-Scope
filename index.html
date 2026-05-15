@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>CineScope - Non-Commercial Movie Discovery Website</title>
+
+    <meta
+      name="description"
+      content="CineScope is a non-commercial movie discovery website created for learning and portfolio purposes. Search movies, explore trending films, and view movie details using TMDb API."
+    />
+
+    <link rel="stylesheet" href="css/index.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <a href="#" class="logo">
+          <i class="fa-solid fa-clapperboard"></i>
+          CineScope
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#features">Features</a>
+          <a href="#about">About</a>
+          <a href="#tmdb">TMDb API</a>
+          <a href="home.html">Browse Movies</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <span class="badge">
+            <i class="fa-solid fa-film"></i>
+            Non-Commercial Movie Discovery Platform
+          </span>
+
+          <h1>
+            Discover Movies,
+            <span>Ratings, Posters & Details</span>
+            in One Place.
+          </h1>
+
+          <p>
+            CineScope is a modern movie search and discovery website created for
+            learning and portfolio purposes. The platform is designed to help
+            users search movies, explore trending titles, view posters, release
+            dates, ratings, overviews, genres, and trailers through a clean and
+            professional interface.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#features" class="btn primary-btn">
+              Explore Features
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a href="#about" class="btn secondary-btn"> Learn More </a>
+          </div>
+        </div>
+
+        <div class="hero-preview">
+          <div class="movie-card card-one">
+            <div class="poster"></div>
+
+            <div class="card-info">
+              <span class="rating">
+                <i class="fa-solid fa-star"></i>
+                8.8
+              </span>
+
+              <h3>Search Movies</h3>
+              <p>Instant suggestions while typing</p>
+            </div>
+          </div>
+
+          <div class="floating-card">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <span>Live Movie Search</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="section-heading">
+          <span>Features</span>
+          <h2>What CineScope Will Offer</h2>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-box">
+            <i class="fa-solid fa-search"></i>
+            <h3>Movie Search</h3>
+            <p>
+              Users will be able to search for movies by title and get relevant
+              results quickly.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <i class="fa-solid fa-bolt"></i>
+            <h3>Search Suggestions</h3>
+            <p>
+              While typing, users will see smart movie suggestions with posters,
+              release years, and basic details.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <i class="fa-solid fa-star"></i>
+            <h3>Ratings & Details</h3>
+            <p>
+              Movie detail views will show ratings, release dates, overview,
+              genres, runtime, and movie status.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <i class="fa-solid fa-fire"></i>
+            <h3>Trending Movies</h3>
+            <p>
+              The homepage will show trending and popular movies so users can
+              discover new titles easily.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <i class="fa-solid fa-image"></i>
+            <h3>Movie Posters</h3>
+            <p>
+              High-quality posters and backdrops will make the website visually
+              rich, modern, and engaging.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <i class="fa-brands fa-youtube"></i>
+            <h3>Trailers</h3>
+            <p>
+              Users will be able to open official trailers when trailer data is
+              available.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about-section">
+        <div class="about-card">
+          <div>
+            <span>About Project</span>
+            <h2>Built for a Clean Movie Browsing Experience</h2>
+          </div>
+
+          <p>
+            CineScope is currently under development as a non-commercial
+            learning and portfolio project. The goal is to create a fast,
+            responsive, and user-friendly movie discovery website using HTML,
+            CSS, JavaScript, and movie data from a third-party movie database
+            API.
+          </p>
+
+          <p>
+            This project is not intended for paid use, subscriptions,
+            advertisements, affiliate earnings, or commercial distribution. It
+            is being developed to demonstrate frontend development, API
+            integration, responsive UI design, and movie search functionality.
+          </p>
+        </div>
+      </section>
+
+      <section id="tmdb" class="tmdb-section">
+        <div class="tmdb-card">
+          <div class="tmdb-icon">
+            <i class="fa-solid fa-database"></i>
+          </div>
+
+          <div>
+            <span>API Usage</span>
+            <h2>TMDb API Integration</h2>
+
+            <p>
+              CineScope plans to use the TMDb API to fetch movie search results,
+              trending movies, posters, release dates, ratings, genres,
+              overviews, and trailer-related data.
+            </p>
+
+            <p class="tmdb-credit">
+              This product uses the TMDb API but is not endorsed or certified by
+              TMDb.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="launch" class="launch-section">
+        <h2>Coming Soon</h2>
+
+        <p>
+          The full version will include real-time movie search, search
+          suggestions, trending movies, detailed movie pages, posters, ratings,
+          and a professional responsive interface.
+        </p>
+
+        <div class="status-box">
+          <span></span>
+          Development in progress
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 CineScope. Non-commercial movie discovery website concept.</p>
+
+      <p class="footer-credit">
+        This product uses the TMDb API but is not endorsed or certified by TMDb.
+      </p>
+    </footer>
+
+    <script>
+      const menuToggle = document.getElementById("menuToggle");
+      const navLinks = document.getElementById("navLinks");
+
+      menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+
+        const icon = menuToggle.querySelector("i");
+
+        if (navLinks.classList.contains("active")) {
+          icon.classList.remove("fa-bars");
+          icon.classList.add("fa-xmark");
+        } else {
+          icon.classList.remove("fa-xmark");
+          icon.classList.add("fa-bars");
+        }
+      });
+
+      navLinks.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("active");
+
+          const icon = menuToggle.querySelector("i");
+          icon.classList.remove("fa-xmark");
+          icon.classList.add("fa-bars");
+        });
+      });
+    </script>
+  </body>
+</html>

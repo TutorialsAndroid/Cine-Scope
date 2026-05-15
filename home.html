@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>CineScope — Movie Search Platform</title>
+
+    <meta
+      name="description"
+      content="Search movies, discover trending films, view ratings, posters, release dates and movie details."
+    />
+
+    <link rel="preconnect" href="https://image.tmdb.org" />
+    <link rel="stylesheet" href="css/home.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="bg-glow glow-one"></div>
+    <div class="bg-glow glow-two"></div>
+
+    <header class="site-header">
+      <nav class="navbar">
+        <a href="#" class="logo">
+          <span><i class="fa-solid fa-clapperboard"></i></span>
+          CineScope
+        </a>
+
+        <div class="nav-links">
+          <a href="#trending">Trending</a>
+          <a href="#search-section">Search</a>
+          <a href="#about">About</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <i class="fa-solid fa-star"></i>
+            Discover movies instantly
+          </div>
+
+          <h1>
+            Search Any Movie.
+            <span>Explore Ratings, Posters & Details.</span>
+          </h1>
+
+          <p>
+            A modern movie discovery website powered by real-time movie data.
+            Search films, view trending titles, and open detailed movie
+            previews.
+          </p>
+
+          <div id="search-section" class="search-box-wrapper">
+            <div class="search-box">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input
+                type="text"
+                id="movieSearch"
+                placeholder="Search movies like Interstellar, Avatar, Jawan..."
+                autocomplete="off"
+              />
+              <button id="clearSearch" title="Clear search">
+                <i class="fa-solid fa-xmark"></i>
+              </button>
+            </div>
+
+            <div id="suggestions" class="suggestions"></div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#trending" class="primary-btn">
+              Explore Trending
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <button class="secondary-btn" id="randomMovieBtn">
+              Surprise Me
+              <i class="fa-solid fa-shuffle"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="glass-card">
+            <div class="poster-stack">
+              <div class="poster-card poster-one"></div>
+              <div class="poster-card poster-two"></div>
+              <div class="poster-card poster-three"></div>
+            </div>
+
+            <div class="hero-stats">
+              <div>
+                <strong>10K+</strong>
+                <span>Movies</span>
+              </div>
+              <div>
+                <strong>Live</strong>
+                <span>Search</span>
+              </div>
+              <div>
+                <strong>HD</strong>
+                <span>Posters</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="trending" class="section">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Now Popular</p>
+            <h2>Trending Movies</h2>
+          </div>
+
+          <button class="refresh-btn" id="refreshTrending">
+            <i class="fa-solid fa-rotate-right"></i>
+            Refresh
+          </button>
+        </div>
+
+        <div id="trendingGrid" class="movie-grid"></div>
+
+        <div id="trendingLoader" class="loader">
+          <span></span>
+          Loading movies...
+        </div>
+      </section>
+
+      <section class="section results-section">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Search Results</p>
+            <h2 id="resultsTitle">Start typing to search movies</h2>
+          </div>
+        </div>
+
+        <div id="resultsGrid" class="movie-grid"></div>
+
+        <div id="emptyState" class="empty-state">
+          <i class="fa-solid fa-film"></i>
+          <h3>No search yet</h3>
+          <p>Type a movie name above and results will appear here.</p>
+        </div>
+      </section>
+
+      <section id="about" class="about-section">
+        <div class="about-card">
+          <h2>Built for Movie Discovery</h2>
+          <p>
+            This frontend can be connected with TMDb API for movie search,
+            trending movies, posters, release dates, ratings, and detailed
+            previews. For production, hide your API key using a backend or
+            serverless function.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div id="movieModal" class="modal">
+      <div class="modal-overlay" id="modalOverlay"></div>
+
+      <div class="modal-content">
+        <button class="modal-close" id="modalClose">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>© 2026 CineScope. Movie discovery website concept.</p>
+    </footer>
+
+    <script src="js/home.js"></script>
+  </body>
+</html>
